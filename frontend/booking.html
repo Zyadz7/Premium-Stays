@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Book a Stay | Premium Stays</title><link rel="stylesheet" href="css/style.css"><script defer src="js/common.js"></script><script defer src="js/booking.js"></script></head>
+<body><div class="site"><header class="inner-nav"><a class="brand" href="index.html">Premium Stays</a><nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="stays.html">Explore stays</a><a href="booking.html">Book now</a><a href="manage.html">Manage</a></nav><button class="theme-toggle" type="button" aria-label="Switch color theme">☾</button></header><main class="page-content"><h1>Request a reservation</h1><p>Choose a property and your travel dates. Your request will be saved in our booking database.</p>
+<form id="booking-form" class="form-panel"><div class="form-grid">
+<label class="full">Stay<select name="stay" id="stay-select" required><option value="">Loading stays…</option></select></label>
+<label>Full name<input name="guestName" required maxlength="100" placeholder="Your full name"></label>
+<label>Email address<input name="email" type="email" required placeholder="name@example.com"></label>
+<label>Check-in<input name="checkIn" id="check-in" type="date" required></label>
+<label>Check-out<input name="checkOut" id="check-out" type="date" required></label>
+<label>Number of guests<input name="guests" id="guest-count" type="number" min="1" step="1" required value="1"></label>
+<p id="booking-price" aria-live="polite"></p>
+</div><div class="form-actions"><button class="button primary" id="submit-booking" type="submit">Submit reservation</button></div><p class="message" id="booking-message" role="status"></p></form></main><footer class="footer-bottom"><span>© 2026 Premium Stays. Student project.</span><a href="index.html">Back to home</a></footer></div></body>
+</html>

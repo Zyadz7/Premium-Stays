@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Manage Stays | Premium Stays</title><link rel="stylesheet" href="css/style.css"><script defer src="js/common.js"></script><script defer src="js/manage.js"></script></head>
+<body><div class="site"><header class="inner-nav"><a class="brand" href="index.html">Premium Stays</a><nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="stays.html">Explore stays</a><a href="booking.html">Book now</a><a href="manage.html">Manage</a></nav><button class="theme-toggle" type="button" aria-label="Switch color theme">☾</button></header><main class="page-content"><h1>Manage stays</h1><p>Add, update or remove properties. Booking requests appear below. This page is a coursework demonstration.</p>
+<form id="stay-form" class="form-panel"><h2 id="form-title">Add a new stay</h2><div class="form-grid" style="margin-top:20px">
+<label>Property name<input name="name" required></label><label>Location<input name="location" required></label>
+<label>Type<select name="type" required><option>Hotel</option><option>Resort</option><option>Villa</option><option>Apartment</option></select></label>
+<label>Price per night (EGP)<input name="price" type="number" min="1" step="1" required></label>
+<label>Maximum guests<input name="guests" type="number" min="1" max="20" step="1" required></label>
+<label>Image<select name="image" required><option value="/images/suite.webp">Hotel suite</option><option value="/images/balcony.webp">Balcony</option><option value="/images/pool.webp">Pool</option><option value="/images/garden.webp">Garden</option><option value="/images/lounge.webp">Lounge</option><option value="/images/hero.webp">Resort terrace</option><option value="/images/exterior.webp">Villa exterior</option><option value="/images/bedroom.webp">Bedroom</option><option value="/images/desert.webp">Desert resort</option></select></label>
+<label class="full">Description<textarea name="description" required></textarea></label>
+<label class="full">Amenities (comma-separated)<input name="amenities" required placeholder="Wi-Fi, Breakfast, Parking"></label>
+<label class="inline-check"><input type="checkbox" name="featured"> Featured on home page</label><label>Featured card label<input name="highlight" placeholder="e.g. Garden"></label>
+</div><div class="form-actions"><button type="submit" class="button primary" id="save-stay">Add stay</button><button type="button" class="button secondary" id="cancel-edit" hidden>Cancel edit</button></div><p class="message" id="manage-message" role="status"></p></form>
+<h2 style="margin-top:48px">Current properties</h2><div class="table-wrap"><table><thead><tr><th>Name</th><th>Location</th><th>Type</th><th>Price / night</th><th>Guests</th><th>Actions</th></tr></thead><tbody id="stay-table"><tr><td colspan="6">Loading properties…</td></tr></tbody></table></div>
+<h2>Booking requests</h2><p style="color:var(--muted); margin-top:6px">Submitted reservations stored in MongoDB.</p><div class="table-wrap"><table><thead><tr><th>Stay</th><th>Guest</th><th>Email</th><th>Check-in</th><th>Check-out</th><th>Guests</th></tr></thead><tbody id="booking-table"><tr><td colspan="6">Loading bookings…</td></tr></tbody></table></div></main><footer class="footer-bottom"><span>© 2026 Premium Stays. Student project.</span><a href="index.html">Back to home</a></footer></div></body>
+</html>
