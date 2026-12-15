@@ -8,7 +8,7 @@ A student hotel and resort booking website. Visitors can browse and filter ficti
 
 | Full name | Student ID | Main contribution |
 | --- | --- | --- |
-| Member 1 | Add ID | Landing page markup and layout |
+| Zyad Aly Youssef | 2406242482| Landing page markup and layout |
 | Member 2 | Add ID | Light/dark theme and responsive CSS |
 | Member 3 | Add ID | Listing and details pages and fetch integration |
 | Member 4 | Add ID | Booking page and form integration |
