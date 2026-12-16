@@ -12,7 +12,9 @@ A student hotel and resort booking website. Visitors can browse and filter ficti
 | Rashad Mohamed Rashad | 2406243156 | Light/dark theme and responsive CSS |
 | Mina Emad Shehata | 2402248742 | Listing and details pages and fetch integration |
 | Adham Alaa Morsy | 2403269668 | Booking page and form integration |
-| Member 6 | Add ID |  Manage page, testing and documentation | 
+| Mosaab Ahmed | 2406258166 |  Express API, CRUD and error handling | 
+| Noor Eldin Wael Kjamis | 2403266298 |  Manage page, testing and documentation | 
+
 
 ## Tech stack
 
